@@ -1,0 +1,90 @@
+[
+  {
+    "userId": "ypEldHrphXPlk6LzhGSBY7j037U2",
+    "ecdhPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "z7rnehhS0sLvQmtNcsbiYqgLFfTqIoKeoxbHNfaMtYo",
+      "y": "tKJTuQV9ioHCwL8lD_mjzWeL0DjYSOiBtfjtwHhYMy4"
+    },
+    "ecdsaPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [
+        "verify"
+      ],
+      "kty": "EC",
+      "x": "RrjCG-qys6c7cg3mQRmgJBVtcsKpfpAnvoLik38LE7o",
+      "y": "aK54VcaPEJ8rpKKYiiZ8X7FMo_UKpunvsjtGYQ05YnM"
+    },
+    "updatedAt": "2026-11-27T17:29:11.287Z"
+  },
+  {
+    "userId": "usr_1795801850974",
+    "ecdhPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "Cke49rQnRZcOJa2XS58BELTJo2yZSFXefVwbEtKU_3E",
+      "y": "8y3tk54qb3xSdM9Q-w2T_SMYIQOESzJVyERdmfj1tvc"
+    },
+    "ecdsaPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [
+        "verify"
+      ],
+      "kty": "EC",
+      "x": "E9T5EiXs6meEDi2OHERzLdDlX0gCg2bGpa-3LPuiWAs",
+      "y": "mK9fsEHPkVVs94SBtcpHjOZa_5p4RPj_s3XwBaMdlQI"
+    },
+    "updatedAt": "2026-11-27T17:51:01.516Z"
+  },
+  {
+    "userId": "usr_1795851524856",
+    "ecdhPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "4Y-A9gxQvAnM_vvxAJkgyc5_dYhF5HdT8WVU4J3W7BM",
+      "y": "PHqX1gel6nE4hdJbQKDx0sIPoR2iXtSeMG_TV8_IoSU"
+    },
+    "ecdsaPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [
+        "verify"
+      ],
+      "kty": "EC",
+      "x": "Z6bb-qacGTaa1Q7ntSWnWPnRTIenju90-9TS7WbK2XE",
+      "y": "kkr1NRwpJ5uiCEpVl9aT3OdfrNaYsmd8DjiSLZhWFYA"
+    },
+    "updatedAt": "2026-11-28T07:39:06.150Z"
+  },
+  {
+    "userId": "usr_1795853737044",
+    "ecdhPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "rWAeEmvHqvELk-U39kBjyA9GEcWPKrWbH0UVERQ0bQs",
+      "y": "5nwbg_XTYETmM8FHeobp6VDp4gbGo8qWMaw1pdleYR4"
+    },
+    "ecdsaPublicJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [
+        "verify"
+      ],
+      "kty": "EC",
+      "x": "HYHGqhqwUTD8BBX75j61pLztGBUJi0uypJQ_pu47BtA",
+      "y": "xsKF-teSLQniapRE7ytAjAtHk4q_vn4k0kRniItyfMg"
+    },
+    "updatedAt": "2026-11-28T08:15:43.829Z"
+  }
+]

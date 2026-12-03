@@ -1,0 +1,75 @@
+{
+  "accounts": {},
+  "settings": {},
+  "messages": {
+    "user_mute_test": [
+      {
+        "mid": "mid_mute_1",
+        "uid": "user_mute_test",
+        "senderId": "sender_spammer",
+        "recipientId": "ig_1",
+        "timestampMs": 1796020332493,
+        "receivedAt": "2026-11-30T06:32:12.493Z",
+        "expiresAt": "2026-12-07T06:32:12.493Z",
+        "encryptedText": "l0rv8Ry/kY/FbLoi.Z+l/Oc9+wwEZn3XIHMiQoA==.3nUnVVwzBfiixAs=",
+        "attachments": [],
+        "isStoryReply": false,
+        "isReaction": false,
+        "isTest": true,
+        "trustLevel": "muted",
+        "riskLevel": "NO_WARNING_SIGNS",
+        "riskScore": 0,
+        "riskLabel": "No warning signs found",
+        "reasons": [],
+        "senderSignals": [],
+        "contentSignals": [],
+        "safeBrowsingChecked": false,
+        "safeBrowsingMatches": [],
+        "isSensitiveSextortion": false,
+        "recommendedActions": [
+          "No warning signs were detected by our automated checks. Still stay careful with unexpected links or requests for codes."
+        ]
+      }
+    ]
+  },
+  "threads": {
+    "user_mute_test": {
+      "sender_spammer": {
+        "uid": "user_mute_test",
+        "senderId": "sender_spammer",
+        "lastMessageMid": "mid_mute_1",
+        "lastMessagePreview": "Hello there",
+        "lastMessageAt": "2026-11-30T06:32:12.493Z",
+        "unreadCount": 1,
+        "read": false,
+        "trustLevel": "muted",
+        "riskLevel": "NO_WARNING_SIGNS",
+        "riskLabel": "No warning signs found",
+        "isSensitiveSextortion": false,
+        "hasTestMessages": true,
+        "messageCount": 1,
+        "updatedAt": "2026-11-30T06:32:12.497Z"
+      }
+    }
+  },
+  "senders": {
+    "user_mute_test": {
+      "sender_spammer": {
+        "uid": "user_mute_test",
+        "senderId": "sender_spammer",
+        "firstSeenAt": "2026-11-30T06:32:12.493Z",
+        "lastSeenAt": "2026-11-30T06:32:12.493Z",
+        "messageCount": 1,
+        "trustLevel": "muted",
+        "userOverrideTrust": "muted",
+        "lastRiskLevel": "NO_WARNING_SIGNS",
+        "followerCount": null,
+        "isUserFollowBusiness": null,
+        "isBusinessFollowUser": null,
+        "isVerifiedUser": null,
+        "updatedAt": "2026-11-30T06:32:12.497Z"
+      }
+    }
+  },
+  "igRecipientToUid": {}
+}

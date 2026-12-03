@@ -1,0 +1,18 @@
+[
+  {
+    "id": "conn_360fd06aeb9974f7e517",
+    "userId": "usr_1795712560338",
+    "appId": "slack",
+    "appName": "Slack",
+    "category": "Work",
+    "connectionType": "slack",
+    "label": "Slack Live Stream",
+    "encryptedSecret": "zgU8lVN3EufR9iTo.JMdCiqB0rxVn/BBKj0p7pw==.W8dXvYQMhEu3EpXkfnXGd0fzTHjhGVEUCQQzbkcfMrQjwNjMmSQKauVQViLr9HrThrNfgRgY",
+    "secretMask": "****fc00",
+    "enabled": true,
+    "receivedCount": 1,
+    "createdAt": "2026-11-26T17:02:43.730Z",
+    "updatedAt": "2026-11-26T17:02:43.879Z",
+    "lastReceivedAt": "2026-11-26T17:02:43.879Z"
+  }
+]

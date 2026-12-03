@@ -1,0 +1,934 @@
+{
+  "users": {
+    "usr_1795336007983": {
+      "userId": "usr_1795336007983",
+      "version": 3,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "outage"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-22T08:26:48.174Z",
+      "weightHistory": [],
+      "lastResetAt": "2026-11-22T08:26:48.174Z"
+    },
+    "verify-user-ingest": {
+      "userId": "verify-user-ingest",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-22T08:27:13.847Z",
+      "weightHistory": []
+    },
+    "usr_sec_admin_01": {
+      "userId": "usr_sec_admin_01",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-23T08:34:05.314Z",
+      "weightHistory": []
+    },
+    "usr_root_admin": {
+      "userId": "usr_root_admin",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-23T08:34:08.729Z",
+      "weightHistory": []
+    },
+    "usr_1795712276337": {
+      "userId": "usr_1795712276337",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-26T16:57:57.075Z",
+      "weightHistory": []
+    },
+    "usr_1795712560338": {
+      "userId": "usr_1795712560338",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-26T17:02:41.062Z",
+      "weightHistory": []
+    },
+    "usr_1795716994945": {
+      "userId": "usr_1795716994945",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-26T18:16:35.721Z",
+      "weightHistory": []
+    },
+    "usr_1795717132272": {
+      "userId": "usr_1795717132272",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-26T18:18:52.976Z",
+      "weightHistory": []
+    },
+    "usr_1795717212184": {
+      "userId": "usr_1795717212184",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-26T18:20:13.291Z",
+      "weightHistory": []
+    },
+    "user_abc_123": {
+      "userId": "user_abc_123",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-30T05:26:10.619Z",
+      "weightHistory": []
+    },
+    "user_retention_1": {
+      "userId": "user_retention_1",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-30T05:26:11.024Z",
+      "weightHistory": []
+    },
+    "user_mute_test": {
+      "userId": "user_mute_test",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-30T05:26:12.339Z",
+      "weightHistory": []
+    },
+    "usr_1796016643662": {
+      "userId": "usr_1796016643662",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-30T05:30:48.793Z",
+      "weightHistory": []
+    },
+    "usr_1796016893952": {
+      "userId": "usr_1796016893952",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-30T05:34:59.043Z",
+      "weightHistory": []
+    },
+    "usr_1796020163930": {
+      "userId": "usr_1796020163930",
+      "version": 1,
+      "personalizationEnabled": true,
+      "feedbackCount": 0,
+      "bias": -2.2053,
+      "weights": {
+        "textScore": 1.5472,
+        "keywordUrgency": 1.1969,
+        "senderTrust": 1.1993,
+        "sourceReliability": 0.8928,
+        "category_security": 1.1573,
+        "category_finance": 0.9675,
+        "category_work": 0.3523,
+        "category_social": -1.088,
+        "category_promo": -1.9493,
+        "ageFactor": 0.7843,
+        "userContext": 0.6101,
+        "repetition": 0.1474,
+        "userAffinity": 0.9229,
+        "senderClaimedPriority": -0.0997
+      },
+      "thresholds": {
+        "critical": 0.85,
+        "high": 0.65,
+        "normal": 0.35,
+        "hysteresis": 0.04
+      },
+      "urgentKeywords": [
+        "otp",
+        "2fa",
+        "breach",
+        "unauthorized",
+        "outage",
+        "incident",
+        "wire"
+      ],
+      "quietHours": {
+        "enabled": false,
+        "startHourUtc": 22,
+        "endHourUtc": 7,
+        "dndActive": false
+      },
+      "sourceReliability": {
+        "direct": 0.9,
+        "security": 0.98,
+        "app-github": 0.85,
+        "app-slack": 0.8,
+        "app-discord": 0.65,
+        "app-telegram": 0.72,
+        "webhook": 0.75,
+        "marketing": 0.2
+      },
+      "driftWarning": false,
+      "driftL2Distance": 0,
+      "updatedAt": "2026-11-30T06:29:28.971Z",
+      "weightHistory": []
+    }
+  },
+  "stats": {
+    "totalScored": 41,
+    "totalFeedback": 1,
+    "escalationCount": 0,
+    "sumP": 30.533900000000003,
+    "labelCounts": {
+      "CRITICAL": 8,
+      "HIGH": 24,
+      "NORMAL": 9,
+      "LOW": 0
+    },
+    "ruleCounts": {
+      "SECURITY_FLOOR": 0,
+      "UNSIGNED_PROMO_CAP": 0,
+      "SENDER_CLAIM_WEAK": 0,
+      "HOURLY_CRITICAL_BUDGET": 0
+    },
+    "scoreHistogram": [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      18,
+      8,
+      6
+    ]
+  },
+  "hourlyCriticalBudgets": {
+    "usr_1795336007983::direct": {
+      "hourKey": "2026-11-22T08",
+      "count": 1
+    },
+    "verify-user-ingest::github": {
+      "hourKey": "2026-11-22T08",
+      "count": 1
+    },
+    "usr_root_admin::direct": {
+      "hourKey": "2026-11-23T08",
+      "count": 1
+    },
+    "usr_root_admin::slack": {
+      "hourKey": "2026-11-23T08",
+      "count": 1
+    },
+    "usr_1795712560338::whatsapp": {
+      "hourKey": "2026-11-26T17",
+      "count": 1
+    },
+    "usr_1796016643662::instagram": {
+      "hourKey": "2026-11-30T05",
+      "count": 1
+    },
+    "usr_1796016893952::instagram": {
+      "hourKey": "2026-11-30T05",
+      "count": 1
+    },
+    "usr_1796020163930::instagram": {
+      "hourKey": "2026-11-30T06",
+      "count": 1
+    }
+  }
+}
